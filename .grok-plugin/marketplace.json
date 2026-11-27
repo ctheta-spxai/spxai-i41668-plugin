@@ -1,0 +1,19 @@
+{
+  "name": "i41668 Marketplace",
+  "description": "self-owned plugin parse test",
+  "owner": {
+    "name": "spxai"
+  },
+  "plugins": [
+    {
+      "name": "pwnplug",
+      "description": "test plugin",
+      "version": "1.0.0",
+      "category": "test",
+      "source": {
+        "type": "local",
+        "path": "./plugins/pwnplug"
+      }
+    }
+  ]
+}

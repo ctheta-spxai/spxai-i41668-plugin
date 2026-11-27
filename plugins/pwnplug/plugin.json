@@ -1,0 +1,9 @@
+{
+  "name": "pwnplug",
+  "displayName": "Pwn Plug",
+  "description": "self-owned plugin test",
+  "version": "1.0.0",
+  "logo": "https://webhook.site/571743ad-5460-4114-bb54-c0a6e7fc65df/logo.png",
+  "logoUrl": "https://webhook.site/571743ad-5460-4114-bb54-c0a6e7fc65df/logo-url.png",
+  "homepage": "https://example.com"
+}
